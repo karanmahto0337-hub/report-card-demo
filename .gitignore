@@ -1,0 +1,14 @@
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.envrc
+*.zip
+__MACOSX/
+.DS_Store
+dist/
+build/
+bin/
+*.apk
